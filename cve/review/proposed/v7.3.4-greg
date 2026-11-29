@@ -1,0 +1,168 @@
+2093bc7fa500 mptcp: fix MP_CAPABLE token migration when cloning reqsk
+4e2b3ef19e0e inet: reject unhashed sockets during established lookups
+6e30287eaf3e media: cx231xx: Fix cleanup path on failure
+0183746ebca4 media: vicodec: fix out-of-bounds write on under-rounded coded dimensions
+c0337e331b06 f2fs: compress: fix to handle race between truncate and writeback
+3bab8c7e0c6b ata: libata-scsi: abort multi-sector pass-through commands when multi_count is 0
+0bc42544a4a0 ASoC: rt712-sdca-dmic: fix drvdata type in the gain controls
+371c2ad16242 cxl/acpi: Check ACPI companion before use
+fd427b8adae4 media: em28xx: fix double free in em28xx_alloc_urbs
+66be62ee5d64 floppy: don't store a stack buffer in timeout_message
+624ee129620a PCI/DOE: Fix double free of a duplicate feature's sysfs name
+f7517b3d8b7f wifi: mt76: mt7615: do not tear down BSS/STA state for monitor vifs
+19e16597f9ba ext4: fix ABBA deadlock in ext4_rmdir()
+fd485d47437b drm/ttm: return an error when kmapping a BO without pages
+d350956d829f proc/task_mmu: handle special PMDs in clear_refs and pagemap
+0c9cb9321cb3 fbdev: core: Initialize modelist in framebuffer_alloc()
+2b23952d70d4 misc: tifm: don't clear dev->driver in tifm_device_remove()
+3cf6de080d97 nvme: bound FDP config log reads to the received buffer
+cd6920b6f3e5 ocfs2: update xattr count before moving bucket entries
+6193ce7896af ocfs2: fix array out of bound access in __ocfs2_find_path()
+2a3e2287877b Bluetooth: hci_debugfs: Pin module for debugfs file operations
+64aabf94eccc Bluetooth: selftest: Pin module for selftest debugfs file operations
+01d0f3d294af fuse: don't launder folios of a bad inode
+ff0545e0c263 sched_ext: Don't leave balance callbacks queued across a pick retry
+78731b46967e bnxt_en: don't leave an XDP program installed when the open fails
+679f6929a66d net: gro: don't chain linear parts larger than gso_size into frag_list
+0fe236afa2b9 drm/amdkfd: fix NULL deref in SDMA HQD debugfs dump on GC 12.1
+47d799a71843 drm/amdkfd: wait for a GPU reset before freeing a BO
+56f8d919739b netdev: Hide the netdev_priv() origin from GCC in netdev_from_priv()
+c5b7a30a5172 ocfs2/cluster: initialize heartbeat regions before publishing them
+9f426f140511 nvmet: take subsys->lock while force-reconnecting in nvmet_subsys_attr_qid_max_store()
+dae739137441 gpiolib: don't report -ENOMEM for a requested line without a label
+ae99c503eb36 mm/hugetlb: unmap the page where the other VMA maps it
+4590752e20aa mm: disallow ioremap'ing ordinary RAM in generic_access_phys()
+454143aeb4c6 userfaultfd: fix UFFDIO_MOVE livelock on large folio with extra references
+d4ea410ce4b8 mm/mempolicy: apply bind policies against the scoped allocation zone
+c1742590d2b2 ceph: reject mdsmaps that claim more than CEPH_MAX_MDS ranks
+7286b2ffe04d ceph: require the dentry lease record to cover struct ceph_mds_reply_lease
+94dbce2ae4fd libceph: reject an initial monmap with no monitors
+b3bf89767e3c ceph: fix integer overflow in the snap trace bounds check
+ec8d583469ed ceph: clamp MDS reply result code to the errno range
+a81513bf5bdf bonding: fix out-of-bounds read of arp_ip_target
+850a7225bc61 tcp: limit tcp_tso_rtt_log to a valid shift count
+fb0f0ef7b5a6 fs/ntfs3: bound CreateAttribute asize against record_size in do_action
+408216b66afd fs/ntfs3: bound DeleteAttribute asize against rec->used in do_action
+635e760169a8 nvmet-rdma: reject short connection requests
+4de32fd05ce9 apparmor: fix NULL ctx->peer derefs in unix socket ctx updates
+d30844001360 apparmor: fix query_data() output overlapping the lookup key
+82f1c815aaef ns: don't add init_ipc_ns and init_net without namespace support
+7d0767c5cd87 soc: qcom: pmic_glink: Fix device access from worker during suspend
+eba0e6297edd mm/page_isolation: fix UBSAN shift-out-of-bounds warning
+fd616dc74e8f xhci: Prevent invalid vdev dereference during sideband unregister
+de81b28f0b83 KVM: arm64: vgic-its: Don't map an LPI from more than one event
+f5cfc8e3b20a mm/madvise: add cond_resched() in THP branch of madvise_cold_or_pageout_pte_range()
+183895979c44 mm: multi-gen LRU: fix NULL lruvec->pgdat deref with memcg disabled on cmdline
+a2ec28dd2a88 media: vivid: round the height down to the vertical subsampling factor
+6a6f3051e705 platform/x86: hp-bioscfg: fix slab-out-of-bounds write in hp_convert_hexstr_to_str()
+d3863210464f mm/ksm: mark migration stores with WRITE_ONCE()
+9f359c031885 jbd2: don't advance j_fc_off before the buffer is recorded
+9057170a941f mm/mempolicy: use vm_normal_folio_pmd() in queue_folios_pmd()
+0bd719cb607e mm/madvise: use vm_normal_folio_pmd() in cold/pageout PMD range
+2d4234f99900 ARM: 9523/1: topology: allocate the cacheinfo early on the boot CPU
+bf4ccbaad8bd fuse: fix copy_file_range reply handling race
+73a73d442f99 netfilter: nf_reject: initialize IPCB at inet ingress
+d06ae66516e1 l2tp: snapshot sequencing state when building transmit headers
+768c6f5fab58 ntfs: hold the runlist lock while expanding a non-resident attribute
+45e0a63f9c86 gve: fix out-of-bounds read in gve_get_flow_rule_entry()
+569a9bb1e561 libceph: fix out-of-bounds reads from repeated CRUSH bucket entries
+134351edc28e ipmr: fully initialize the synthetic IP header in ipmr_get_route()
+aa1799e93f5e ipmr, ip6mr: validate packets injected into the register vif on xmit
+06be918062ad ALSA: usb-audio: Bound packet copies by the PCM buffer size
+493a77a9f20f ALSA: ua101: Bound packet copies by the PCM buffer size
+c3fed6272bb4 drm/amdgpu: guard VCE/UVD sched entity teardown on failed probe
+ac0159129e2c kgdb: Fix buffer overflow in the 'm' packet handler
+9ca9e8c857b5 kgdb: Fix buffer overflow in the qRcmd packet handler
+a913281f6001 apparmor: don't revalidate inherited files under files->file_lock
+b1a25e8e143e i3c: mipi-i3c-hci: Bounce short reads irrespective of the IOMMU
+9ff738f93084 media: v4l2-ctrls: do nothing if controls[0] == NULL in cluster functions
+a8296bfabd11 media: em28xx: fix inverted tuner capability check for VBI device
+717e45f97246 spi: atmel-quadspi: balance runtime PM and pclk across system sleep
+6a100811c7c5 mm/list_lru: don't copy stale shrinker id from non-memcg-aware shrinkers
+ff05910cb1b7 fanotify: report names longer than NAME_MAX
+e1a881ea4674 ext4: fix fast commit replay failing on a read-only mount
+418adcde9903 ext4: skip extra isize expansion while unmounting
+d1472ca2ca5d md: don't hand out the array before md_alloc() has added mddev->kobj
+926767a9be88 PCI: Set supported_speeds in set_pcie_port_type()
+0ca21fe11145 irqchip/atmel-aic[5]: Disable interrupts in the irq_pm_shutdown() callbacks
+e4fdc82f55cf hwmon: (corsair-cpro) Make wait_input_report_lock IRQ safe
+16fcb1c446f1 ntfs: fix kunmap_local() of advanced pointers in check_mft_mirror()
+a5ec71084996 ntfs: fix kmap_local leak in ntfs_check_logfile()
+b18a7c6d75bc drm/amd/display: don't WARN when removing an unallocated MST payload
+f6fa1d60ec3c net/rds: ib: don't enable IRQs in rds_ib_conn_free()
+b14fcabd34e0 ucount: take the rlimit reference before checking the limit
+d42032c0fe3c mm/hugetlb: don't clear the resv_map of a VMA whose lock is held
+ba4c3c202919 drm/amdgpu: reject CS chunks too large for kvmalloc()
+52957e813f2f drm/amdkfd: split vram_pages of SVM ranges prefetched without a GPU mapping
+f5dd4833463e wifi: mt76: mt792x: fix UAF in SDIO TX path when out of memory
+ab9567336171 media: rc: Add missing locking for keymap
+258239e79b84 ntfs: do not use a stale runlist pointer when undoing $MFT extension
+d53b5aa5cfae aio: fix NULL deref when a fault races ring truncation
+a290a9e5cf5f iov_iter: fix NULL deref in iov_iter_alignment()
+627cdcbc2a2e backing-file: always end a queued write
+242757d109bd ARM: imx: Fix suspend/resume crash with Clang CFI
+329750292e9d xfarray: don't crash when sorting if array element crosses a folio
+829c4d21148a dm-snapshot: fix crash if dm_io_client_create fails
+843bc34db94b drm/nouveau: don't dereference outp before checking it in nouveau_dp_irq
+daa379e2b74d media: uvcvideo: Fix NULL deref on events for uninitialized controls
+c657eb609197 media: vicodec: fix NULL deref on oversized frame
+e1301ab8a841 speakup: Fix NULL pointer dereference on VT switch + selection
+6f412f9fe6a1 media: vidtv: fix frontend reference leak on unbind
+38ed7182f349 lib/842: reject output overflows from index and short data
+deb631649882 lib/842: require a complete history block for repeat templates
+e2fcb0040b0b fs/ntfs3: fix integer overflow in find_log_rec() causing OOB read
+019560d23450 cxl/port: Clear cached dport pointers when a dport is removed
+9c4ee79190c8 f2fs: check every cur_*_segno[] entry on readonly images
+a261f0cacacc ublk: mark the io command cancelable before publishing it
+50f2103fce43 rds: fix out-of-bounds conn_path walks via handshake exthdrs
+5562eaecdaf9 ntfs: fail the mount when $MFT needs its own extent records
+e4b6b865d45d fbcon: Rebuild rotated font buffer on font change
+6c7a7007c5b7 PM: EM: allocate the cpumask for every perf domain
+bc418e234e5b ceph: validate fscrypt auth blob length
+823d21c78453 ceph: fix uninitialized err in ceph_netfs_issue_read()
+b6743653d134 macvlan: fix passthru promiscuity accounting while down
+d1512773a0d5 nvmet-rdma: fix out-of-bounds write in nvmet_rdma_map_sgl_inline()
+c1df9c0c0536 tcp: fix reordering addition overflow in MTU probing
+7c0b82d08790 memory: brcmstb_dpfe: Fix out-of-bounds access due to DCPU offset
+10d58823cb44 wifi: rtw88: fix out-of-bounds CAM write when key table is full
+35b028b25451 i3c: master: Fix out-of-bounds read in DMA bounce buffer setup
+d516455c9405 kobject: fix out-of-bounds access in kobject_action_type()
+ddea230c9fc2 iommu/vt-d: Avoid out-of-range shift in qi_desc_dev_iotlb_pasid()
+b067d3c1f90b ext4: fix out-of-bounds read in ext4_get_group_info()
+c367d3bf721f RISC-V: KVM: Fix IPI delivery for out-of-order vcpu_id
+b7b273844b94 platform/x86/amd: hfi: Fix out-of-bounds reads when parsing ranking data
+41a3f4bc3e4a ARM: 9520/1: cacheinfo: avoid out-of-bounds write in populate_cache_leaves()
+c0a3e153804f parisc: eisa_enumerator: Fix out-of-bounds reads of the EEPROM buffer
+9a6cb1da4f3b scsi: handle out-of-range SG_SET_TIMEOUT values
+cdbb60f00f87 ceph: fix out-of-bounds read in ceph_netfs_issue_op_inline()
+8a7029896772 cpufreq: stats: Fix potential out-of-bounds access in deferred reset
+6b07f8c06cac memory: brcmstb_dpfe: Bounds check DCPU-supplied MSG_ARG_COUNT
+10d8dfda1c08 media: adv7604: avoid negative array index in log_status when cp_read fails
+a2d7dc538da2 power: supply: qcom_smbx: validate battery float voltage
+33ed0a0567e0 gfs2: reject invalid inode sizes
+78ea2058abf3 affs: validate blocks before freeing them
+bbddb219b00a usb: fotg210: validate endpoint index in ep0 handlers
+b4243850393f clk: mvebu: ap-cpu-clk: Assign .num before accessing .hws
+78ce55b7913a powerpc/bpf: fix buffer overflow in JIT for large BPF programs
+afe5d5a74739 apparmor: check accept index + 1 is in bounds
+da9f1312b06e clk: tenstorrent: Assign .num before accessing .hws
+b5c2df429773 crypto: nx - validate 'ignore' before subtracting in decompress
+4c767c5dd9bc mm/page_isolation: guard compound_order() against racing
+25bf9e549360 ocfs2: restrict OCFS2_INVALID_SLOT suballoc slot to system inodes
+fbd12e8dabc8 wifi: mt76: mt76x02: validate TX-status rate index before mac80211 handoff
+02ee864e8d21 usb: typec: ucsi: ccg: Validate altmode index in GET_CURRENT_CAM response
+6dea092b261f platform/x86: hp-wmi: fix heap OOB read and memory corruption in hp_wmi_perform_query()
+231bbd135772 clk: qcom: ipq-cmn-pll: Assign .num before accessing .hws
+fd65108f5001 ALSA: cs46xx: fix unit mismatch in DSP code area bounds check
+c1398cf11b31 Bluetooth: L2CAP: Reject mode changes on connected channels
+e2f4edfc061e spi: amd: fix len==0 underflow and FIFO overflow
+400be69515c3 hwmon: (gigabyte_waterforce) reject short input reports
+94a6736bb5ab ipmr: only copy pktinfo to cache reports
+42aa44371810 scsi: ufs: bsg: Validate request_len before accessing request
+0405670e50f2 libceph: Fix unsafe decode in ceph_redirect_decode()
+10655007b9b6 libceph: Fix multiple unsafe decodes in ceph_oloc_decode()
+d8fc89b5bfe4 libceph: reject mismatched CRUSH weight-set sizes
+f3c7bee984aa ASoC: qcom: qdsp6: q6afe: fix clk vote response type mismatch
+9866cb13ba4d drm/amdkfd: validate SRAT subtables before parsing
+a156148976ea USB: gadgetfs: do not WARN about excessively large memory allocations
+648b08aa37c1 USB: cdc-acm: fix urb leak on disconnect
