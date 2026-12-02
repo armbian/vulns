@@ -1,0 +1,469 @@
+2093bc7fa500 mptcp: fix MP_CAPABLE token migration when cloning reqsk
+4e2b3ef19e0e inet: reject unhashed sockets during established lookups [auto: cve already created]
+ab9567336171 media: rc: Add missing locking for keymap [auto: already quorate]
+38125d38d850 drm/nouveau: reject zero-size notifier object allocation [auto: already quorate]
+b46ddaf08234 drm/nouveau/svm: drain fault handler before freeing svmm [auto: already quorate]
+827eb9328eae drm/nouveau: disable the fence uevent work instead of just cancelling it [auto: already quorate]
+f60849975a88 drm/nouveau: cancel the DP IRQ work before freeing the connector [auto: already quorate]
+843bc34db94b drm/nouveau: don't dereference outp before checking it in nouveau_dp_irq
+a74c7832b118 drm/amdgpu: recompute the dw estimate after allocating a new VM update job [auto: already quorate]
+cd49f62f4161 media: redrat3: Ensure we don't read beyond the end of the packet [auto: already quorate]
+f9b33ec40420 media: sunxi-cir: Ensure no more interrupts can occur before free [auto: already quorate]
+f7509d2567cf media: ir-hix5hd2: Ensure rdev is setup before interrupts are enabled [auto: already quorate]
+30b35fd2b999 media: imx-jpeg: finish the job on device_run() error paths [auto: already quorate]
+a61fb39759d7 udf: Make sure there's enough space for LVID implementation use field [auto: already quorate]
+398e3fa789aa aio: prevent eventfd/epoll recursion on poll
+eb85469f0dd6 ipc/mqueue: release notification resources during inode eviction [auto: already quorate]
+b32177ead5f8 remoteproc: elf_loader: Bound the section header table
+d1750c530e9b soc: qcom: geni-se: Fix fw_end computed before round-up; propagate size to caller
+28b9c15f1829 soc: qcom: geni-se: Fix write to read-only firmware buffer
+7d0767c5cd87 soc: qcom: pmic_glink: Fix device access from worker during suspend
+9a2390959685 udf: validate the device specification EA before using it [auto: already quorate]
+7c0b82d08790 memory: brcmstb_dpfe: Fix out-of-bounds access due to DCPU offset
+6b07f8c06cac memory: brcmstb_dpfe: Bounds check DCPU-supplied MSG_ARG_COUNT [auto: already quorate]
+10d58823cb44 wifi: rtw88: fix out-of-bounds CAM write when key table is full [auto: already quorate]
+273b0a8be083 wifi: rtw89: cap firmware section_num before parsing [auto: already quorate]
+712b75152c00 clk: mstar: msc313-mpll: fix off-by-one in clock array allocation
+b9f34a95a810 mtd: spi-nor: sfdp: check the length of the xSPI Profile 1.0 table
+1413f38f3719 mtd: spi-nor: sfdp: check the length of the SCCR map
+669bb5af15d4 fs: make sure to call fsnotify_inoderemove() only once when inode is dead [auto: already quorate]
+1ba17b5a5418 media: hws: Wait for IRQ handler before returning buffers [auto: already quorate]
+a691c5498641 media: cx231xx-audio: drain wq_trigger before audio fini [auto: already quorate]
+6e30287eaf3e media: cx231xx: Fix cleanup path on failure [auto: already quorate]
+b8dd133d96a4 media: au0828: Free URBs when starting DVB streaming fails [auto: already quorate]
+cb37e83f1bbd media: i2c: tc358743: add missing color-space strings
+816c4628b23e media: go7007: bound EZ-USB I2C transfers to the usb_buf size [auto: already quorate]
+0183746ebca4 media: vicodec: fix out-of-bounds write on under-rounded coded dimensions [auto: already quorate]
+2532e9d2f8cc media: vicodec: make encoder CAPTURE dimensions read-only [auto: already quorate]
+2af02ccd048b media: vidtv: fix uaf in vidtv_bridge_on_new_pkts_avail
+19fa5407da5e media: microchip-isc: synchronize the IRQ before disabling clocks on stop [auto: already quorate]
+00d87c379915 media: microchip-isc: disable histogram and flush AWB work on teardown [auto: already quorate]
+d8983c47d4d9 media: microchip-isc: do not touch WB registers when not streaming [auto: already quorate]
+4957d480a0c8 media: stm32: csi: unregister async notifier on cleanup [auto: already quorate]
+10d8dfda1c08 media: adv7604: avoid negative array index in log_status when cp_read fails [auto: already quorate]
+bad6ce6e0856 media: stv090x: bound DiSEqC reply length to msg[] size [auto: already quorate]
+6d7e70111b9c media: stv0900: bound DiSEqC reply length to msg[] size [auto: already quorate]
+ae8a4b51df30 media: nuvoton: npcm-video: quiesce VCD IRQ before teardown [auto: already quorate]
+e22872703386 media: require two-byte Cypress type 04 records
+d776369a9ede ACPI: pfr_update: zero-initialize capability query result [auto: already quorate]
+30167fadbf87 hte: tegra194-test: shut down timer before GPIO release
+db560f4b1c52 power: supply: bq27xxx: Ensure poll work is cancelled on remove [auto: already quorate]
+a2ec28dd2a88 media: vivid: round the height down to the vertical subsampling factor [auto: already quorate]
+a19c9502a69b media: cx231xx: preserve I2C transfer length
+1adaefca7111 media: vivid: cancel svid ctrl work on release [auto: already quorate]
+27953c044974 media: vicodec: zero-initialize stateful decoder heap buffers [auto: already quorate]
+38ed7182f349 lib/842: reject output overflows from index and short data [auto: already quorate]
+deb631649882 lib/842: require a complete history block for repeat templates [auto: already quorate]
+33ed0a0567e0 gfs2: reject invalid inode sizes [auto: already quorate]
+61f7eee7d466 PM: CPU: Restore synchronize_rcu() to cpu_pm_unregister_notifier() [auto: already quorate]
+5cdbd6d3a3a1 PCI: endpoint: pci-epf-vntb: Manage virtual NTB and PCI bus lifetime [auto: already quorate]
+78ea2058abf3 affs: validate blocks before freeing them [auto: already quorate]
+936293c9f3f4 dm vdo indexer: prevent delta list overflow on load [auto: already quorate]
+5d37f99e4d25 f2fs: drop pending discard commands before reserving device alias [auto: already quorate]
+c0337e331b06 f2fs: compress: fix to handle race between truncate and writeback [auto: already quorate]
+2b30842e52d9 ACPI: SBS: Fix NULL pointer dereference on allocation failure
+d2f977008cbb ata: libata: Do not leave ata_host_stop() registered when activation fails
+6a6f3051e705 platform/x86: hp-bioscfg: fix slab-out-of-bounds write in hp_convert_hexstr_to_str() [auto: already quorate]
+2f497d23652f ntfs3: bound index head insertions by buffer capacity
+bbddb219b00a usb: fotg210: validate endpoint index in ep0 handlers [auto: already quorate]
+41742e35268d md/raid5: fix NULL pointer dereference in raid5_free_percpu
+38c795105992 md/raid5: validate payload size before calculating payload_len [auto: already quorate]
+f94c9b68bb5f spi: spi-qpic-snand: publish the ECC context to snandc->qspi
+016f22d2268e crypto: zynqmp-sha - fix NULL pointer dereference in init_tfm
+36e96b469da2 ACPI: CPPC: Propagate errors from cross-CPU FFH calls [auto: already quorate]
+995e7d468070 cpufreq: CPPC: Create the FIE worker before enabling PCC callbacks [auto: already quorate]
+3bab8c7e0c6b ata: libata-scsi: abort multi-sector pass-through commands when multi_count is 0
+35b028b25451 i3c: master: Fix out-of-bounds read in DMA bounce buffer setup
+b1a25e8e143e i3c: mipi-i3c-hci: Bounce short reads irrespective of the IOMMU [auto: already quorate]
+d72e0fb3b00c signalfd: don't dequeue the forced fatal signals [auto: already quorate]
+c73e9f04445f leds: ktd2692: Pass context to regulator cleanup
+ae6cfbad7ca3 media: ene_ir: Ensure teardown is done in the correct order [auto: already quorate]
+d74ac4016ba6 media: serial_ir: Fix race condition where timer can be re-armed [auto: already quorate]
+27303392aa87 media: ir_toy: Validate the maximum tx carrier [auto: already quorate]
+05d9c515cf13 media: meson-ir-tx: Prevent divide by zero in meson_irtx_prepare_pulse()
+2cb947450e0e nilfs2: fix checkpoint root lifetime on sysfs errors [auto: already quorate]
+ae5f89b23cb8 md: validate bblog_size when loading v1.x badblocks metadata [auto: already quorate]
+9770bb7d335f crypto: hisilicon/hpre - fix pointer dereference before length check
+5d504e65516d crypto: qat - zero the VF migration state buffer on save [auto: already quorate]
+9ff738f93084 media: v4l2-ctrls: do nothing if controls[0] == NULL in cluster functions
+14165cd16fa7 media: go7007: unregister the I2C adapter on USB probe failure [auto: already quorate]
+fd2258999ecd mfd: da903x: Cancel IRQ work during teardown [auto: already quorate]
+ff1227f70eea nilfs2: fix deadlock between nilfs_evict_inode() and find_inode() [auto: already quorate]
+0bc42544a4a0 ASoC: rt712-sdca-dmic: fix drvdata type in the gain controls [auto: already quorate]
+b4243850393f clk: mvebu: ap-cpu-clk: Assign .num before accessing .hws
+4c72635f9138 fuse: don't shorten the folio descriptor at LLONG_MAX
+a647a53bc89a dcache: report a Tasks-RCU quiescent state in dentry_kill()
+7c7df141dcab ASoC: sdw_utils: clear stale RT711 device reference on exit
+975d4a6a6d4d MIPS: mm: align hugetlb mappings in arch_get_unmapped_area() [auto: already quorate]
+0cb17268887e MIPS: mm: do not write a huge TLB entry when the probe misses [auto: already quorate]
+9332af5220d4 ALSA: mpu401: shut down timer before freeing MPU [auto: already quorate]
+a3f438368c59 iio: amplifiers: ad8366: reject devices without match data
+85e2c8ca7ac9 iio: dac: ad5755: validate SPI match data
+6ac1faf4de61 iio: dac: mcp4821: reject devices without match data
+206fc54554c2 iio: pressure: bmp280: validate SPI match data
+7f7a119a370e iio: adc: ad7192: reject devices without match data
+7830650d5293 iio: adc: ad7606: reject devices without match data
+a07b5db685b2 iio: adc: max11205: reject devices without match data
+c72144098fa9 iio: accel: adxl372: reject devices without match data
+e2fcb0040b0b fs/ntfs3: fix integer overflow in find_log_rec() causing OOB read [auto: already quorate]
+456189f9c714 fs/ntfs3: reject an oversized resident attribute on the inline iomap path
+953439251b59 media: venus: Fix iova allocation from restrict region
+200473c198b2 media: iris: Fix iova allocation from restrict region
+fa2e77ac5bf8 m68k: dmasound: Keep the Q40 IRQ handler registered
+24affb84d98e powerpc64/bpf: fix percpu private stack leak on JIT failure [auto: already quorate]
+78ce55b7913a powerpc/bpf: fix buffer overflow in JIT for large BPF programs [auto: already quorate]
+da9f1312b06e clk: tenstorrent: Assign .num before accessing .hws
+7131aaa74bcc nilfs2: ignore non-fatal signals during synchronous log write wait
+1c1e2d90aa45 i3c: master: adi: free the IRQ before unregistering the master [auto: already quorate]
+dd6ecace5785 drm/msm/hdmi: Handle msm_hdmi_power_on() errors during .atomic_pre_enable()
+c52929073fcc staging: rtl8723bs: fix RX buffer OOB write from device-reported length [auto: already quorate]
+43ba38e1e02b media: v4l2-isp: reject zero-sized parameter blocks [auto: already quorate]
+901d72d26b6d media: mali-c55: Check the parameters buffer address before copying [auto: already quorate]
+907273d00dab media: mali-c55: Check the statistics buffer address before filling
+ce6c6dd632b3 media: tw686x: fix V4L2 device lifetime on probe failure [auto: already quorate]
+fd427b8adae4 media: em28xx: fix double free in em28xx_alloc_urbs [auto: cve already created]
+a8296bfabd11 media: em28xx: fix inverted tuner capability check for VBI device
+3e75af9f41c7 pps: generators: stop the generator on unregister [auto: already quorate]
+daa379e2b74d media: uvcvideo: Fix NULL deref on events for uninitialized controls [auto: already quorate]
+780cd10c8e78 crypto: sa2ul - Fix HMAC key preparation [auto: already quorate]
+a91d9346a70b crypto: caam - fix double-free in caam_rsa_set_priv_key_form() [auto: already quorate]
+b5c2df429773 crypto: nx - validate 'ignore' before subtracting in decompress
+cf533b4d3630 KVM: arm64: Validate the host vCPU's VM before reading it under pKVM [auto: already quorate]
+a2bb5f5c67a9 KVM: arm64: Pin the host vCPU before adjusting its PC under pKVM [auto: already quorate]
+a875c43dd95e media: rockchip: rga: quiesce IRQ before releasing m2m state
+1d563e3d718a media: chips-media: wave5: Handle polling IRQ thread failure
+b3a805dd5a83 media: meson: vdec: size capture planes from the aligned canvas [auto: already quorate]
+ec95ae226f24 media: amphion: drain message work before releasing core state
+96ea6bc6835f media: amphion: prevent unbind while video instances are open [auto: already quorate]
+19449e913cf0 media: rkvdec: do not destroy borrowed SRAM pool [auto: already quorate]
+7c7f31405b76 media: mediatek: jpeg: Avoid context access after job finish [auto: already quorate]
+96f6b5e22959 media: verisilicon: rockchip: Fix leaks in init [auto: already quorate]
+c657eb609197 media: vicodec: fix NULL deref on oversized frame [auto: already quorate]
+8e26d4c20ed2 media: hantro: disable runtime PM before hardware teardown
+717e45f97246 spi: atmel-quadspi: balance runtime PM and pclk across system sleep
+329750292e9d xfarray: don't crash when sorting if array element crosses a folio
+66be62ee5d64 floppy: don't store a stack buffer in timeout_message
+624ee129620a PCI/DOE: Fix double free of a duplicate feature's sysfs name
+eba0e6297edd mm/page_isolation: fix UBSAN shift-out-of-bounds warning
+33afd07412a1 mm/page_table_check: skip zero pages
+6a100811c7c5 mm/list_lru: don't copy stale shrinker id from non-memcg-aware shrinkers
+956aeff185e7 mm: hugetlb: return -ENOSPC on memcg charge failure [auto: already quorate]
+e95d29c5df84 mm: hugetlb: drop refcount before freeing on memcg charge failure [auto: already quorate]
+405c00e43a9c resource: fix lost wakeup when waiting for a muxed region [auto: already quorate]
+a156148976ea USB: gadgetfs: do not WARN about excessively large memory allocations
+b6bec5b63a5b init: fix early boot crash with bare hostname parameter
+6163a859649e ocfs2: exit recovery thread on mount error path [auto: already quorate]
+1ddadc6d41c1 ocfs2: free replay slots in ocfs2_recovery_exit() [auto: already quorate]
+25bf9e549360 ocfs2: restrict OCFS2_INVALID_SLOT suballoc slot to system inodes [auto: already quorate]
+49930b1b557c KVM: arm64: timers: Compute an offset-applied CVAL from the current count
+fbd12e8dabc8 wifi: mt76: mt76x02: validate TX-status rate index before mac80211 handoff
+f7517b3d8b7f wifi: mt76: mt7615: do not tear down BSS/STA state for monitor vifs [auto: already quorate]
+f5dd4833463e wifi: mt76: mt792x: fix UAF in SDIO TX path when out of memory [auto: already quorate]
+82856da2d3b6 wifi: mt76: fix memory leak in USB TX path [auto: already quorate]
+a7871a7ae5a8 wifi: mt76: take rcu_read_lock in the USB/SDIO tx completion path [auto: already quorate]
+0c5b0c3eb1d6 spi: stm32: fix double free of SRAM buffer on MDMA fallback
+e1274a6bc40a aoe: pull in the headers each received packet type reads [auto: already quorate]
+af5ca2d75147 PCI/sysfs: Pass the device name length in UTF-16 code units [auto: already quorate]
+6c17c57d45ef wifi: rtw89: fix IE length passed to cfg80211_find_ie() in WoW AKM
+2f90facc7b94 crypto: algif_skcipher - rewind rounded output bytes [auto: already quorate]
+6cf3ab38b0d5 ALSA: hda/hdmi: clamp num_cvts against cvt_nids[] in hdmi_read_pin_conn
+ff05910cb1b7 fanotify: report names longer than NAME_MAX
+e1a881ea4674 ext4: fix fast commit replay failing on a read-only mount
+9f359c031885 jbd2: don't advance j_fc_off before the buffer is recorded [auto: already quorate]
+418adcde9903 ext4: skip extra isize expansion while unmounting
+19e16597f9ba ext4: fix ABBA deadlock in ext4_rmdir() [auto: already quorate]
+b067d3c1f90b ext4: fix out-of-bounds read in ext4_get_group_info() [auto: already quorate]
+de7f49c12566 nilfs2: validate directory position after llseek in readdir [auto: already quorate]
+df333b72c0e1 riscv: cfi: Bounds check restore token before swap [auto: already quorate]
+d1472ca2ca5d md: don't hand out the array before md_alloc() has added mddev->kobj [auto: already quorate]
+ae0298a5fbef mm/memory: constrain generic_access_phys() to page boundary [auto: already quorate]
+52d95a55a011 mm/execmem: free ROX cache chunks only when they span an entire vm area [auto: already quorate]
+c1dd5e24a82d mm/zswap: publish the initial pool with list_add_rcu()
+9057170a941f mm/mempolicy: use vm_normal_folio_pmd() in queue_folios_pmd() [auto: already quorate]
+2176dea8d8c1 xen/gntdev: prevent private mappings from becoming writable [auto: already quorate]
+a7831c657c90 soc: fsl: dpio: Free the IRQ before releasing the I/O object [auto: already quorate]
+3b4854b69ee7 xen/pcifront: check that an AER callback exists before calling it [auto: already quorate]
+1c8f6308e557 iommu/dma: Catch scatterlist length overflows [auto: already quorate]
+fd485d47437b drm/ttm: return an error when kmapping a BO without pages [auto: already quorate]
+86f2537877d6 wifi: ath12k: validate MAC/PHY capability count before saving [auto: already quorate]
+648b08aa37c1 USB: cdc-acm: fix urb leak on disconnect [auto: already quorate]
+09fa66ec1b48 misc: fastrpc: fix double-free in fastrpc_map_attach() error path [auto: already quorate]
+9e47ad9c562e misc: fastrpc: Allocate entire reserved memory for Audio PD in probe [auto: already quorate]
+61b6d1df1d62 xen-blkfront: Fix IO race during unplug [auto: already quorate]
+37b2ee6747b7 vfio/mlx5: Fix boundary check in set_report_output()
+019560d23450 cxl/port: Clear cached dport pointers when a dport is removed [auto: already quorate]
+8f0d16174102 usb: core: don't set drvdata to NULL in usb_unbind_interface()
+02ee864e8d21 usb: typec: ucsi: ccg: Validate altmode index in GET_CURRENT_CAM response [auto: already quorate]
+68c5cb7574c5 usb: xhci: Fix bounce buffer overflow [auto: cve already created]
+fd616dc74e8f xhci: Prevent invalid vdev dereference during sideband unregister [auto: already quorate]
+eb2ee5047576 mailbox: bcm74110: Cap rx_svc_init_list growth to prevent PMC-induced OOM
+7b3cc361b594 mailbox: qcom-ipcc: Guard against NULL con_priv in send_data()
+48859f8018d9 m68k: Fix seccomp filtering on ColdFire and 68000 [auto: already quorate]
+e7daa54802c5 USB: serial: sierra: fix urb leak on write completion [auto: already quorate]
+829c4d21148a dm-snapshot: fix crash if dm_io_client_create fails
+d350956d829f proc/task_mmu: handle special PMDs in clear_refs and pagemap [auto: already quorate]
+5445a6359d71 mm/madvise: reclaim isolated folios if PTE restart fails [auto: already quorate]
+ebd1a08c1921 mm/shmem: report RCU-tasks quiescent states while undoing a range
+e4b92891aaca mm/shmem: don't release a swapin-error marker as a swap entry
+192dddd5aa45 platform/x86/amd/pmf: Validate the APTS state index
+540b8ae192af platform/x86: hp-bioscfg: fix 16-byte heap overflow for empty auth token [auto: already quorate]
+6dea092b261f platform/x86: hp-wmi: fix heap OOB read and memory corruption in hp_wmi_perform_query()
+9f3eebbbd103 platform/x86/amd/pmf: Fix power_supply refcount leak in amd_pmf_get_battery_prop()
+b7b273844b94 platform/x86/amd: hfi: Fix out-of-bounds reads when parsing ranking data [auto: already quorate]
+317a8be73091 fbdev: sh_mobile_lcdcfb: Restore the per-overlay sysfs attributes [auto: already quorate]
+0c9cb9321cb3 fbdev: core: Initialize modelist in framebuffer_alloc()
+81ae1f9a6c85 fbdev: ssd1307fb: check for fb_deferred_io_init() error
+5b234b0dd29d fbdev: xen-fbfront: check for fb_deferred_io_init() error [auto: already quorate]
+eae055f33e41 fbdev: udlfb: check for fb_deferred_io_init() error [auto: already quorate]
+8ea6c6e77ccf fbdev: smscufx: check for fb_deferred_io_init() error [auto: already quorate]
+5192201aaac2 fbdev: sh_mobile_lcdc: check for fb_deferred_io_init() error
+171be684bfa3 arm64/mm: Treat faults taken by EFI runtime firmware as kernel faults
+33d337816e00 serial: 8250_exar: store the GPIO platform device in struct exar8250
+2b23952d70d4 misc: tifm: don't clear dev->driver in tifm_device_remove() [auto: already quorate]
+e1301ab8a841 speakup: Fix NULL pointer dereference on VT switch + selection [auto: cve already created]
+231bbd135772 clk: qcom: ipq-cmn-pll: Assign .num before accessing .hws
+909307cea08a nvme-rdma: don't complete a request after a bogus remote invalidation [auto: already quorate]
+f9e43d924bc7 nvme-auth: fail when the controller does not authenticate itself [auto: already quorate]
+9d820d55b3cb nvmet: free the bvec on file namespace range errors [auto: already quorate]
+44512543ff04 nvmet: require authentication before property set [auto: already quorate]
+3cf6de080d97 nvme: bound FDP config log reads to the received buffer [auto: already quorate]
+31b8a6af19b7 nvmet: zns: don't leak stale memory in zone management receive [auto: already quorate]
+a85e09bd6cc8 f2fs: convert inline quota files when turning quota on [auto: already quorate]
+94a219eda3b5 sh: intc: Sort the prio and sense lists after filling them
+018e5a021904 accel/qaic: Cancel Sahara read data work on removal [auto: already quorate]
+9c4ee79190c8 f2fs: check every cur_*_segno[] entry on readonly images [auto: already quorate]
+0fe4573c822c spi: ljca: validate the response length before copying the data [auto: already quorate]
+b822ad8d702d lib: decompress_bunzip2: fix integer overflow in run-length decoding
+cd6920b6f3e5 ocfs2: update xattr count before moving bucket entries [auto: already quorate]
+6193ce7896af ocfs2: fix array out of bound access in __ocfs2_find_path() [auto: already quorate]
+f439d79e8cd1 tmpfs: fix unicode_map leaks in casefold option handling [auto: already quorate]
+fd65108f5001 ALSA: cs46xx: fix unit mismatch in DSP code area bounds check
+176b38b84ae5 platform/x86: hp-bioscfg: fix OOB reads in hp_get_string_from_buffer() [auto: already quorate]
+f2769668959f platform/x86: hp-bioscfg: NUL-terminate the SPM auth token [auto: already quorate]
+8276a44f0a0b serial: 8250_omap: set priv->line before enabling the IRQ [auto: already quorate]
+bbca7c312ab2 nvme: make the DH-HMAC-CHAP secret attributes readable by root only [auto: already quorate]
+ea9854a169e9 spi: cadence-xspi: reject SDMA transfers larger than the requested length
+ef9690269999 spi: cadence-xspi: fix stack buffer overflow in the Marvell b0 path [auto: already quorate]
+80dafbcb705c ARM: 9491/1: alignment: restore uaccess state on emulation fault [auto: already quorate]
+41a3f4bc3e4a ARM: 9520/1: cacheinfo: avoid out-of-bounds write in populate_cache_leaves()
+926767a9be88 PCI: Set supported_speeds in set_pcie_port_type()
+c1398cf11b31 Bluetooth: L2CAP: Reject mode changes on connected channels [auto: cve already created]
+c5ebb0245fe9 Bluetooth: L2CAP: Reject invalid TxWindow in configuration requests [auto: cve already created]
+226fa3b676cb Bluetooth: L2CAP: Use default TxWindow for zero socket option [auto: cve already created]
+4ad7c1bd5f3d crypto: qat - initialise state_lock on every path in adf_devmgr_add_dev()
+4921634ac0a9 crypto: qat - fix use of destroyed vf2pf_lock on VF restart
+0ca21fe11145 irqchip/atmel-aic[5]: Disable interrupts in the irq_pm_shutdown() callbacks
+7db773075501 spi: jcore: fix divide-by-zero when speed_hz is zero
+e64309198eda KVM: arm64: Turn vcpu->arch.pause into a counter [auto: already quorate]
+f0be928a4138 spi: npcm-fiu: limit UMA data_size to the 16-byte staging buffer
+b94ba9a1f2d5 cxl/events: Test CME counter expiry with equality, not bitwise AND
+0473a5b06636 mfd: tps65217: Fix NULL pointer dereference on IRQ init failure
+9e44f0df3fff spi: bcm-qspi: reject oversized dummy bytes in mspi exec_mem_op [auto: already quorate]
+e2f4edfc061e spi: amd: fix len==0 underflow and FIFO overflow [auto: already quorate]
+453d0f47b174 ring-buffer: Take cpus_read_lock() when changing the subbuf order [auto: already quorate]
+4da700e2cadf dax: Return errors from dax_core_init()
+2d36ec73836e net: erspan: set lltx to avoid sch_direct_xmit deadlock [auto: already quorate]
+4c454b5b2634 ublk: keep a canceled FETCH round canceling until the server is gone [auto: already quorate]
+a261f0cacacc ublk: mark the io command cancelable before publishing it [auto: already quorate]
+b59e96011d22 ublk: mark the batch fetch command cancelable before linking it [auto: already quorate]
+c8b349f9daf6 ublk: let STOP_DEV cancel the server's commands before its release [auto: already quorate]
+56453199d28f net: skbuff: don't BUG() on a bad csum_start in skb_copy_and_csum_dev() [auto: already quorate]
+50f2103fce43 rds: fix out-of-bounds conn_path walks via handshake exthdrs [auto: already quorate]
+5dfa91a5ec53 ipv6: defrag: orphan skb before queuing [auto: already quorate]
+5bef8649bb9a sctp: hold transport reference across connect wait [auto: already quorate]
+65cf6863606b RDS/IB: validate receive fragment completions [auto: already quorate]
+01d0f3d294af fuse: don't launder folios of a bad inode
+e7ccc777a040 virtio_fs: read the vring size under virtio_fs_mutex in ->get_tree
+5364d081125a virtiofs: validate fixed-output response length [auto: already quorate]
+bf4ccbaad8bd fuse: fix copy_file_range reply handling race [auto: already quorate]
+afc9cde716b2 ublk: pin module while release work is pending [auto: already quorate]
+68d4a6ea6cc6 ALSA: seq: oss: Skip events until fully initialized [auto: already quorate]
+de81b28f0b83 KVM: arm64: vgic-its: Don't map an LPI from more than one event [auto: already quorate]
+ff0545e0c263 sched_ext: Don't leave balance callbacks queued across a pick retry
+4bef20bbb9e0 alpha: handle VM_FAULT_HWPOISON in do_page_fault() [auto: already quorate]
+9b8be19d5dc9 alpha: load the MMU context when switch_mm() switches the current task [auto: already quorate]
+020d2e70b753 alpha: run check_mmu_context() from finish_arch_post_lock_switch() [auto: already quorate]
+0d92845ac5db alpha: only use a targeted tbi() when the target mm is really current [auto: already quorate]
+c0db730bf05e alpha: invalidate the local context in flush_tlb_page() [auto: already quorate]
+721bb7a12977 alpha: invalidate the local context in flush_tlb_mm() [auto: already quorate]
+fe221b7b2d3e alpha: do not skip TLB shootdown IPIs for kthread-borrowed mms [auto: already quorate]
+4a953ee228f5 RDMA/uverbs: Fix uobject leak in DMABUF release [auto: already quorate]
+84182c48999f spi: ch341: handle transfers without a TX or RX buffer [auto: already quorate]
+e4fdc82f55cf hwmon: (corsair-cpro) Make wait_input_report_lock IRQ safe
+0007654a7bf1 lib/buildid: reject file offsets that do not fit in pgoff_t [auto: already quorate]
+73a73d442f99 netfilter: nf_reject: initialize IPCB at inet ingress [auto: already quorate]
+400be69515c3 hwmon: (gigabyte_waterforce) reject short input reports [auto: already quorate]
+78731b46967e bnxt_en: don't leave an XDP program installed when the open fails [auto: already quorate]
+a6ede4054551 f2fs: flush SIT journal during filesystem resize [auto: already quorate]
+5831f5fef100 rtc: pcf8563: pass the driver data to the alarm interrupt handler
+da13e0e72a73 cgroup: fix cgroup.kill for exited thread group leader [auto: already quorate]
+5820ca58b409 netdevsim: reject cls_bpf programs bound to another device
+679f6929a66d net: gro: don't chain linear parts larger than gso_size into frag_list
+82da1acad6fd ALSA: compress: reject buffer geometry change on gapless next_track [auto: already quorate]
+d06ae66516e1 l2tp: snapshot sequencing state when building transmit headers [auto: already quorate]
+fca746064d56 ntfs: avoid truncate and writeback deadlock [auto: already quorate]
+ca4366067205 ntfs: validate attribute-list sizes before allocation [auto: already quorate]
+5562eaecdaf9 ntfs: fail the mount when $MFT needs its own extent records [auto: already quorate]
+82a5e003ef09 ntfs: fail the mount when $MFT's data size exceeds its allocation
+768c6f5fab58 ntfs: hold the runlist lock while expanding a non-resident attribute [auto: already quorate]
+258239e79b84 ntfs: do not use a stale runlist pointer when undoing $MFT extension
+69ba74e8a5df ntfs: balance the $MFT runlist lock in data extension error paths
+16fcb1c446f1 ntfs: fix kunmap_local() of advanced pointers in check_mft_mirror() [auto: already quorate]
+a5ec71084996 ntfs: fix kmap_local leak in ntfs_check_logfile() [auto: already quorate]
+89467388e8af ntfs: roll back the ACL xattr commit when the WSL mode update fails [auto: already quorate]
+8a5d87c2ba30 ALSA: emux: Stop voices before freeing zones in all cases [auto: already quorate]
+443ed4edc267 ALSA: line6: Handle period elapsed calls outside the locks [auto: already quorate]
+afc1de47a7ab blk-mq: clear stale inactive flag on hctx reuse
+bebad4505094 drm/amdkfd: fix doorbell allocation race creating duplicate allocations [auto: already quorate]
+b18a7c6d75bc drm/amd/display: don't WARN when removing an unallocated MST payload
+030d47cc6720 drm/amdkfd: don't drop an SVM CWSR reference that was never taken [auto: already quorate]
+47d799a71843 drm/amdkfd: wait for a GPU reset before freeing a BO [auto: already quorate]
+53d9ef2f518a drm/amdgpu: wait for pending page table updates before switching a VM to CPU updates [auto: already quorate]
+56f8d919739b netdev: Hide the netdev_priv() origin from GCC in netdev_from_priv() [auto: already quorate]
+6ace56ed7b13 ipv6: remove ifaddr from hash during ifdown list cleanup [auto: already quorate]
+06227034e2d9 ipv6: serialize address publication with device teardown [auto: already quorate]
+ffb668669ce4 ipv6: do not restart DAD for a dead ifaddr [auto: already quorate]
+10463bcd4349 fbcon: Include font geometry in the rotated font cache [auto: already quorate]
+e4b6b865d45d fbcon: Rebuild rotated font buffer on font change [auto: already quorate]
+f6fa1d60ec3c net/rds: ib: don't enable IRQs in rds_ib_conn_free()
+b70ab4075037 exfat: advance valid_size to EOF for append writes [auto: already quorate]
+03ac97285b69 exfat: dirty all new pages when extending valid_size [auto: already quorate]
+748ad4ba13cd exfat: zero invalid tail on partial overwrites [auto: already quorate]
+1043264c3cfa exfat: mark straddling folio RO and zero the post-EOF range [auto: already quorate]
+b4c282c0d82e exfat: free clusters beyond EOF when a write fails or is short [auto: already quorate]
+f5aee8ae5f85 ocfs2: reserve value tree metadata when moving an xattr into the inode
+c5b7a30a5172 ocfs2/cluster: initialize heartbeat regions before publishing them [auto: already quorate]
+9f426f140511 nvmet: take subsys->lock while force-reconnecting in nvmet_subsys_attr_qid_max_store() [auto: already quorate]
+70cd4623f3e5 mshv_vtl: reject poll files with multiple waitqueues
+b5b8c81836e2 pppoe: delete session hash entries by pointer match [auto: already quorate]
+46cbf85155e5 net: wwan: iosm: validate msg_head before indexing msg_ring [auto: already quorate]
+69be770908ae ata: libata-sff: fix race between IRQ deferral and ata_sff_flush_pio_task() [auto: already quorate]
+49184daab016 exportfs: Release the get_name() directory file synchronously [auto: already quorate]
+8dc4116041e2 fs: don't lose inodes that another LRU walker is isolating [auto: already quorate]
+b14fcabd34e0 ucount: take the rlimit reference before checking the limit [auto: already quorate]
+0ffc7534a210 cpufreq: intel_pstate: cancel HWP notify work in driver cleanup [auto: already quorate]
+6c7a7007c5b7 PM: EM: allocate the cpumask for every perf domain [auto: already quorate]
+df0ef2710876 tpm: tpm_nsc: stop using the cleanup callback as dev.release
+dae739137441 gpiolib: don't report -ENOMEM for a requested line without a label [auto: already quorate]
+c0a3e153804f parisc: eisa_enumerator: Fix out-of-bounds reads of the EEPROM buffer
+b7fd977fec0d i2c: mt7621: fix copying uninitialized kernel stack with reduced page_len
+dc5ca34f5e8d spi: zynq-qspi: fix address buffer corruption and support 4-byte address
+94a6736bb5ab ipmr: only copy pktinfo to cache reports [auto: already quorate]
+8ccd731b63a0 posix-cpu-timers: Fix pid refcount leak in do_cpu_nanosleep() signal path [auto: already quorate]
+524d95c8a200 timekeeping: Require permission to set auxiliary clocks [auto: already quorate]
+45e0a63f9c86 gve: fix out-of-bounds read in gve_get_flow_rule_entry() [auto: already quorate]
+2e63ac76cc08 scsi: ufs: bsg: Clear the reply buffer before use
+42aa44371810 scsi: ufs: bsg: Validate request_len before accessing request
+1ae42513205a scsi: ufs: bsg: Reject UIC commands with a non-zero result byte
+e4a9b7640914 scsi: ufs: core: Clear stale UIC result byte before peer DME retries
+2327df6d2a29 scsi: ufs: core: Fix a deadlock between clock scaling and device commands [auto: already quorate]
+eb7aa7fd673f scsi: libiscsi_tcp: Prevent R2T range check overflow [auto: already quorate]
+085bb18a0b91 scsi: sd: Mark the disk dead if runtime resume fails in sd_remove() [auto: already quorate]
+6b9c1f49971e scsi: ufs: core: Fix double completion in ufshcd_clear_lu_cmds() [auto: already quorate]
+7cfdfdd65579 scsi: ufs: core: Remove completed-without-interrupt path in ufshcd_abort() [auto: already quorate]
+5dd57e77eff4 ocfs2/cluster: remove zero-address nodes from IP tree on teardown [auto: already quorate]
+aa09311c40f6 mm/vma: don't leak the commit charge on mmap failure [auto: already quorate]
+ae99c503eb36 mm/hugetlb: unmap the page where the other VMA maps it [auto: already quorate]
+d42032c0fe3c mm/hugetlb: don't clear the resv_map of a VMA whose lock is held [auto: already quorate]
+f61e1cf15fb4 mm/hugetlb: fix endless write fault on a leftover uffd bit [auto: already quorate]
+4590752e20aa mm: disallow ioremap'ing ordinary RAM in generic_access_phys()
+50ee565c1e90 mm/memfd: fix hugetlb reservation accounting in error paths [auto: already quorate]
+f5cfc8e3b20a mm/madvise: add cond_resched() in THP branch of madvise_cold_or_pageout_pte_range()
+4cd78a2dcfbb mm: page_alloc: make defrag_mode retries follow the promoted order
+3ae91e3079b1 mm/mlock: use a long for the page count in mlock_fixup() [auto: already quorate]
+454143aeb4c6 userfaultfd: fix UFFDIO_MOVE livelock on large folio with extra references [auto: already quorate]
+60f34fedf3a4 mm/swap: fix swap_cache_get_folio() returning a folio that left the swap cache [auto: already quorate]
+1a2993227e8a mm/page_vma_mapped: continue past nonmatching huge PMDs [auto: already quorate]
+34e753f8d927 mm/mremap: populate calculated fields in vrm state correctly [auto: already quorate]
+bdda2887cbf3 riscv: mm: exclude invalid THP PMDs from page table check [auto: already quorate]
+183895979c44 mm: multi-gen LRU: fix NULL lruvec->pgdat deref with memcg disabled on cmdline
+cf66375465b9 fscrypt: Fix missing barrier in fscrypt_find_mode_key() [auto: already quorate]
+7259fb011c14 erofs: hold real inodes for shared files
+68c11eed4f80 KVM: arm64: Sanitise ID_AA64MMFR3_EL1.S1P[IO]E [auto: already quorate]
+979b7ed4457a ceph: avoid pending truncate during nonblocking cap acquire [auto: already quorate]
+71975d6e0db1 ceph: fix longname buffer overflow in ceph_fname_to_usr() [auto: already quorate]
+cdbb60f00f87 ceph: fix out-of-bounds read in ceph_netfs_issue_op_inline() [auto: already quorate]
+c1742590d2b2 ceph: reject mdsmaps that claim more than CEPH_MAX_MDS ranks [auto: cve already created]
+7286b2ffe04d ceph: require the dentry lease record to cover struct ceph_mds_reply_lease [auto: cve already created]
+0405670e50f2 libceph: Fix unsafe decode in ceph_redirect_decode() [auto: already quorate]
+10655007b9b6 libceph: Fix multiple unsafe decodes in ceph_oloc_decode() [auto: already quorate]
+d8fc89b5bfe4 libceph: reject mismatched CRUSH weight-set sizes [auto: already quorate]
+94dbce2ae4fd libceph: reject an initial monmap with no monitors
+b3bf89767e3c ceph: fix integer overflow in the snap trace bounds check [auto: cve already created]
+e51cf76e7275 ceph: Fix xattr buffer leak in __send_cap() [auto: already quorate]
+52913831ba56 ceph: fix 32-bit overflow in readdir reply count check [auto: already quorate]
+569a9bb1e561 libceph: fix out-of-bounds reads from repeated CRUSH bucket entries [auto: already quorate]
+ec8d583469ed ceph: clamp MDS reply result code to the errno range [auto: already quorate]
+bc418e234e5b ceph: validate fscrypt auth blob length [auto: already quorate]
+7f702e1703c9 ceph: bound name skips in ceph_mdsmap_decode() by the message end [auto: already quorate]
+8cab7e7461f8 ceph: validate MDS reply fragtree split array length [auto: already quorate]
+166375898d29 ceph: validate encoded xattr name lengths [auto: already quorate]
+823d21c78453 ceph: fix uninitialized err in ceph_netfs_issue_read() [auto: already quorate]
+f3c7bee984aa ASoC: qcom: qdsp6: q6afe: fix clk vote response type mismatch
+e21fb64a8c4a ASoC: qcom: audioreach: fix module cfg blob size handling [auto: already quorate]
+efee699f6de0 net: usb: pegasus: check rx pkt_len against the received length [auto: already quorate]
+a81513bf5bdf bonding: fix out-of-bounds read of arp_ip_target
+134351edc28e ipmr: fully initialize the synthetic IP header in ipmr_get_route() [auto: already quorate]
+aa1799e93f5e ipmr, ip6mr: validate packets injected into the register vif on xmit [auto: already quorate]
+09280680f2ea ipmr: drop packets with unknown ingress VIF
+87409eedc543 loop: check for read-write open mode on LOOP_SET_STATUS in lo_compat_ioctl() [auto: already quorate]
+06be918062ad ALSA: usb-audio: Bound packet copies by the PCM buffer size [auto: already quorate]
+493a77a9f20f ALSA: ua101: Bound packet copies by the PCM buffer size [auto: already quorate]
+f75062536e2d ixgbe: reserve TX timestamp after skb preparation [auto: already quorate]
+85cebdfee765 LoongArch: Remove arch-specific __smp_mb__{before,after}_atomic() [auto: already quorate]
+8a7029896772 cpufreq: stats: Fix potential out-of-bounds access in deferred reset [auto: already quorate]
+486d396b19e9 arm64/mm: restrict transparent contpte mappings to valid PTEs
+90d91a192751 drm/amdkfd: Validate the control stack of a restored queue [auto: already quorate]
+1233dd17f99c drm/amdkfd: tear down KFD processes before early fini_sw on disconnect [auto: already quorate]
+c3fed6272bb4 drm/amdgpu: guard VCE/UVD sched entity teardown on failed probe
+ba4c3c202919 drm/amdgpu: reject CS chunks too large for kvmalloc()
+52957e813f2f drm/amdkfd: split vram_pages of SVM ranges prefetched without a GPU mapping
+9866cb13ba4d drm/amdkfd: validate SRAT subtables before parsing
+2e0f334f5c71 drm/amdkfd: send SMI process and VM fault events only to allowed clients [auto: already quorate]
+c1584e10a7de drm/amdgpu: drop the gang leader reference when freeing gang jobs [auto: already quorate]
+d3ff07f5acc5 net: limit priority VLAN untag depth [auto: cve already created]
+d54b21d82430 net: hisilicon: hisi_femac: Stop the receiver before releasing the RX ring [auto: already quorate]
+fb0f0ef7b5a6 fs/ntfs3: bound CreateAttribute asize against record_size in do_action [auto: already quorate]
+408216b66afd fs/ntfs3: bound DeleteAttribute asize against rec->used in do_action [auto: already quorate]
+f517cae63331 ntfs3: fix mapping pairs bounds check for alignment [auto: already quorate]
+6fb4e32f2ce3 inet: frags: prevent acceptance of partially authenticated reassembly [auto: already quorate]
+1e860f42f41c ppp: fix stale pointer access after pskb_may_pull in ppp_ccp_peek [auto: already quorate]
+635e760169a8 nvmet-rdma: reject short connection requests [auto: cve already created]
+d1512773a0d5 nvmet-rdma: fix out-of-bounds write in nvmet_rdma_map_sgl_inline() [auto: already quorate]
+94f93c61b1a5 nvmet-fc: only send read data for successful commands [auto: already quorate]
+9fb4adbc3975 nvmet: pci-epf: require SGLs to match the command data length [auto: already quorate]
+11db8ab55e1a nvmet-fc: Tear down the association when the admin queue allocation fails [auto: already quorate]
+5db358f3a7f9 nvme-tcp: fix io_work priority inversion when send_mutex is held
+18fc5f6f1ca9 nvmet: Finish the blk plug when integrity allocation fails [auto: already quorate]
+5c279fcabb0e nvmet: Free the old negotiation state when restarting authentication [auto: already quorate]
+ac0159129e2c kgdb: Fix buffer overflow in the 'm' packet handler
+9ca9e8c857b5 kgdb: Fix buffer overflow in the qRcmd packet handler
+1acb4fd2d011 fsverity: Explicitly require FMODE_READ to retrieve hashes [auto: already quorate]
+28d74059fddb fsverity: Tell LSMs about signature only after verity is enabled [auto: already quorate]
+4de32fd05ce9 apparmor: fix NULL ctx->peer derefs in unix socket ctx updates [auto: already quorate]
+a913281f6001 apparmor: don't revalidate inherited files under files->file_lock [auto: already quorate]
+a4193b4af359 iomap: don't mark unwritten parts of a folio uptodate [auto: already quorate]
+eb8ab8c23e71 iomap: keep large chunks from defeating the bio cap [auto: already quorate]
+948e604aca8a mount: refuse setns() with a shared fs_struct again [auto: already quorate]
+bf5ba73c9bdd userns: don't drop the exec securebits [auto: already quorate]
+c810ee88cdab blk-iocost: abort weight transfer on invalid donation weights
+eeecea75ece2 proc: don't let an entry below /proc/<pid>/net be a mountpoint [auto: already quorate]
+dda51b737216 tcp: check congestion control restriction first
+7ccd884a5e53 apparmor: avoid potential double free when remapping DFA tables [auto: already quorate]
+afe5d5a74739 apparmor: check accept index + 1 is in bounds [auto: already quorate]
+dc4dd12f80e4 net/packet: check TX_RING fragments before memory accounting [auto: already quorate]
+c1df9c0c0536 tcp: fix reordering addition overflow in MTU probing [auto: already quorate]
+d30844001360 apparmor: fix query_data() output overlapping the lookup key [auto: already quorate]
+6ec46f8f1977 apparmor: remove fs entries created by a failed policy load [auto: already quorate]
+078e122f3bf0 arm64/gcs: release GCS on failed fork [auto: already quorate]
+d53b5aa5cfae aio: fix NULL deref when a fault races ring truncation [auto: already quorate]
+19b18e01d036 backing-file: enforce append-only and immutable backing inodes [auto: already quorate]
+a290a9e5cf5f iov_iter: fix NULL deref in iov_iter_alignment() [auto: already quorate]
+627cdcbc2a2e backing-file: always end a queued write
+79b496ebe382 splice: avoid stale f_pos writeback on error [auto: already quorate]
+c3d355f427ce fs: let backing files inherit FMODE_NONOTIFY from the user file [auto: already quorate]
+82f1c815aaef ns: don't add init_ipc_ns and init_net without namespace support
+97ba44a2aa4c apparmor: on failed load ensure profile files are removed before parent
+cf27412f19c9 x86/bugs: Mitigate TSA on AMD Zen5 [auto: already quorate]
+dc6d814562b6 xen-netback: Fix XenBus connection failure cleanup [auto: cve already created]
+f96f16592a32 xen-netback: Zero out sring pointers on unmap [auto: cve already created]
