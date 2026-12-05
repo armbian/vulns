@@ -1,0 +1,50 @@
+name: "Mirror from kernel.org"
+
+# Exact mirror of a kernel.org tree (every branch and tag) into this repo.
+# This workflow and .github/mirror.sh live on the branch 'armbian-mirror';
+# every other ref comes from upstream. armbian/linux, armbian/vulns and
+# armbian/stable-queue use the same files: only the env block differs.
+on:
+  schedule:
+    # Every 15 minutes, off the full and half hour: GitHub drops many runs there.
+    - cron: "4,19,34,49 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mirror-sync
+  cancel-in-progress: false
+
+env:
+  UPSTREAM: "https://git.kernel.org/pub/scm/linux/security/vulns.git"
+  # armbian/linux only: Linus' master as branch 'mainline'. The master of
+  # linux-stable lags it by days. Empty in the other mirrors.
+  MAINLINE: ""
+
+jobs:
+  sync:
+    if: ${{ github.repository_owner == 'armbian' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: armbian-mirror
+          path: wf
+      # Only changed refs are fetched and pushed: a run without changes takes seconds.
+      - name: "Mirror the changed branches and tags"
+        env:
+          TARGET: "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+        run: bash wf/.github/mirror.sh
+
+  keepalive:
+    if: ${{ github.repository_owner == 'armbian' }}
+    needs: sync
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: liskin/gh-workflow-keepalive@f72ff1a1336129f29bf0166c0fd0ca6cf1bcb38c # v1.2.1
