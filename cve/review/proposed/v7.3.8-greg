@@ -1,0 +1,140 @@
+7de69da15088 gve: Fix race between stats query and queue reconfig
+edc9a730ad3c gve: Block invalid ring sizes when device options are 0
+fa1c0f103fd6 kho: do not expose incoming sub-blob contents in debugfs
+d7e77168da34 Bluetooth: hci_sync: Fix remaining advertising instance UAFs
+18a7abf1a0b1 ipv6, calipso: fix data-race in calipso_cache_add() bucketsize check
+bfccb4e44e47 net/mlx5e: Release FIB event work flows before dropping RTNL
+729f807b58f6 eth: fbnic: skip freed Tx rings in fbnic_get_ts_stats()
+38c94b99f874 btrfs: wait for a grace period before freeing a new device
+3b112e854286 btrfs: fix a race between reflink and compressed writes
+1ab3fb564f20 tcp: Don't clear saddr before ->put_port().
+e50436deae92 tcp: fix negative sk_forward_alloc after MSG_ZEROCOPY append
+14f6b10422d6 bpf, sockmap: Clear the redirect target after the stream parser runs
+6ca87397aeeb drm/syncobj: Limit the number of handles and use kvmalloc for user-sized arrays
+ae14fe6f367a fbdev: smscufx: allocate the size advertised in smem_len
+ed52e47133f7 fbdev: smscufx: don't free registered framebuffer on probe error
+e8645fe74198 fbdev: smscufx: keep the usb_device alive while ufx_data is in use
+74aee8e06277 gpio: virtio: bound the line names block by its configured size
+9e3032dc4d92 gpio: virtio: compute the line names size in a size_t
+b04be22bf6ea KVM: PPC: Book3S HV: Take SRCU read lock around kvmppc_h_page_init() call
+97a5aa11cc0c mm/kasan/kunit: add double-free tests involving kfree_rcu_sheaf()
+e212c463eee9 mm/kasan: detect double-free involving kfree_rcu_sheaf()
+a70672b9b3ac RDMA/siw: Fix use-after-free in siw_mem_id2obj()
+82d46dedf750 RDMA/srpt: bound the indirect descriptor table to the IU
+252fc17ff4fb RDMA/srpt: reject zero-length buffer descriptors
+612293fb469c scsi: sd_zbc: Cap zone report count by buffer size
+e9e66aa5ef1a ocfs2/dlmfs: keep the superblock alive during lock work
+fffc86cbe3eb ocfs2: advance locking_state through the live cursor
+5158f371face ocfs2: fix kernel BUG in ocfs2_page_mkwrite() when write_end fails
+f277230d002d ocfs2: serialize inode journal access with shutdown
+ba4bbac98e65 usb: gadget: f_uac1_legacy: fix double close of the ALSA devices
+d1458f8c2282 ALSA: hda/tas2781-spi: Set tas_hda->dev in probe
+899af9ffd267 KEYS: serialise key instantiation against keyctl_chown_key()
+e290c77088e6 ext4: fix OOB memmove in ext4_xattr_set_entry
+e509726660dd xfrm: interface: drop non-IP packets before pskb_inet_may_pull()
+50abb4245e1e userfaultfd: clear the inherited uffd bit in move_swap_pte()
+1eaa31fa4112 x86/rust: use `-Zindirect-branch-cs-prefix` for RETPOLINE builds
+c901e8fddd3a gpiolib: wait for pending label frees before cleaning up desc_srcu
+e3916fa03f4d i40e: avoid resetting BQL state when freeing temporary Tx rings in set_ringparam
+5beb86f98c3d Bluetooth: L2CAP: return LE credits from recvmsg under the conn lock
+43b85636ea0d drm/vc4: Drop BO usecnt before releasing the old FB
+12a321af56c4 drm/vc4: Complete async page flips from an ordered workqueue
+bd6e011c8121 ASoC: qcom: q6dsp-lpass-clocks: Set driver data before registering clocks
+65f42f1fa038 fgraph: Do not mark index 0 in every shadow stack frame
+c3fe8795ecd8 accel/rocket: Fix drm_mm UAF on close vs in-flight job
+2d8b3d9b210a btrfs: zstd: fix UAF due to race between putting workspace and reclaim
+9191c2c1a76a fuse: fix possible UAF in fuse_direntplus_link()
+69e0c4933147 s390/cert_store: Fix potential use-after-free in invalidate_keyring_keys()
+92d377a61176 s390/cert_store: Fix potential use-after-free caused by find_cs_keyring()
+7c8dcf322b0d Bluetooth: MGMT: Fix use-after-free in mgmt_powering_down()
+6df984631391 virtiofs: fix use-after-free of fs->tag on device removal
+0383a66dabd7 ksmbd: pin parent dentries in SMB2 CREATE ACL path
+f60f98881b54 kprobes: Switch ftrace ops when adding probe with post_handler
+c5f343c189aa memory: tegra: Shut down Tegra210 EMC timers before teardown
+ec95877e2ea1 wifi: ath9k: make sure we stop the wmi tasklet on init fail
+7470a1f2a84d scsi: lpfc: Fix race conditions in ELS retry handling
+1d7a52778858 Bluetooth: mgmt: Fix mesh transmission locking and lifetime
+cc8d022e8679 HID: corsair: use disable_work_sync() to tear down the LED workers
+7a505bb0168a net: clear skb->mac_len in skb_unset_mac_header()
+9383a7fdcb27 btrfs: remove devid kobject when deleting a missing device
+3c625090b46b bpf: Reject kernel threads in bpf_task_work_schedule()
+c4b134969ce3 drm/vmwgfx: Erase the detached resource entry on resource release
+45a25a1bfd26 Bluetooth: hci_qca: clear qca_memdump when discarding dump packets
+2e002a1d05b1 gpiolib: keep the line state workqueue alive until device release
+ccf8bda05b19 hugetlbfs: move hugetlbfs_free_inode tracepoint to ->destroy_inode()
+81c8333141b9 net/tls: serialize context removal in tls_device_down()
+4656934d460d ipvs: ftp: skip conntrack templates in ip_vs_ftp_out
+cf5518aa1832 mm/filemap: stop fault-around when the walk steps back
+90d95fbc1bcc RDMA/rtrs: Register client event handler after capability check
+cf2212fd3053 rust: str: tie Formatter to its backing buffer
+a4e667346a8d xarray: fix index jumping backwards in xas_find()
+f834c81f108f smb: client: do not let the server grow a write subrequest
+5f8554105545 tracing/osnoise: Don't start a kthread in timerlat user-space mode
+8e324d767bdc ALSA: timer: Protect the slave instance flags with the timer lock
+5ae07c10854f ipvs: fix problems during connection deletion
+06b6fbe05f5c Bluetooth: L2CAP: Use a reserved ident for L2CAP_LE_CREDITS
+e8a71f284ba7 maple_tree: fix rcu reader NULL dereference after the tree is emptied
+f51d35b81fb5 maple_tree: update internal warning and bug_on code
+cf704cc62ffa net: e1000: fix warning in iounmap on probe failure
+7411fb192907 tcp: initialize ir_rmt_addr and ir_loc_addr in cookie_v6_check()
+0e56ff4441ee net/mlx5: DR, Fix out-of-bounds write when sync to HW fails
+49276f7c85ba tracing/fprobe: Do not let KASAN check the $stackN read
+cbaaeff649b7 net: sock_reuseport: Check program type on the migration path
+bf675c921655 bpf: Reserve cookie and ip in the trampoline for tail calls
+86cedb416c46 bpf: Leave nothing behind in the frame of bpf_throw()
+f7a40c2de8d4 bpf: Add the symbol of a prog before its id
+f28ed533106b bpf: Fix NULL dereference in XDP redirect from async callbacks
+bcab0b98566b selftests: ublk: add test for going live over canceled io commands
+97e48904cbdb accel/rocket: number the cores by devicetree position, not bind order
+264b67a79010 drm/amdkfd: don't check the HMM range when getting its pages failed
+63b42ad2fdd3 drm/amdkfd: keep the DMA addresses of a range intact if splitting fails
+030e6d11d3e5 drm/vmwgfx: do not hand the embedded sg_table to the PRIME core
+5b4b87935bf9 dma: swiotlb: Round restricted DMA pool size down to IO_TLB_SEGSIZE
+a088b092a896 EDAC/i5000: Fix slot number passed to determine_mtr()
+b438bb88f65a fbdev: vfb: Validate framebuffer geometry and memory size
+e6e2181c6920 gpio: ljca: Validate the pin index of interrupt events
+a0abc1e4c9d5 ieee802154: require CAP_NET_ADMIN for SIOCSIFADDR
+f2540da93a11 sctp: do not free a new asoc peeled off while sendmsg slept
+98382d41f92f net: bridge: fix skb leak of reinjected link-local frames
+3a191eec3627 smb: client: convert path_consumed to mount charset units
+1bcff832c48d KEYS: Fix crash on big_key read
+1372648980b8 mm/page_alloc: apply per-task GFP context in bulk allocator
+d4fdde3257a5 fs: set I_METADATA_WRITEBACK in mmb_mark_buffer_dirty()
+9e28836b480c pNFS: avoid repeatedly cancelling I/O for the same lseg
+42269cdb3d3b gpio: mvebu: fix sleeping-while-atomic in mvebu_gpio_level_irq_mask()
+9bd8ee0c1614 smb: client: don't replay handle reopens inside SMB2_open()
+ad4bb983915d btrfs: fix race between concurrent sync direct IO writes
+b3a433f20f0a bpf, sockmap: Keep the parser and sk_data_ready in sync
+0ad8ea7fa7dc landlock: Fix layer composition of LANDLOCK_ACCESS_FS_REFER
+d4e4cd04de2c ipvs: avoid stack overflow from recursive connection expiration
+40e53dad45a9 jbd2: set JBD2_LOADED under j_state_lock
+2c517088d2ef bpf: Do not trust the neighbour of tp_btf/neigh_create
+eee4285a8c3c drm/vmwgfx: log MOB limits outside the manager spinlock
+b3a3f241dace fbcon: Avoid cancel_delayed_work_sync() in atomic context
+46846939d5f3 scsi: rdac: Keep the error status when controller lookup fails
+4e83ea5b2219 watchdog: npcm: fix sleeping clock call in restart handler
+fe5988e8708e scsi: target: Fix NULL pointer dereference in target_dev_alua_lu_gp_store()
+a10ec8dba777 smb: client: fix busy dentry and inode on unmount from late oplock break
+340ca61e9d31 smb: client: fix busy dentry on unmount from persistent handle reopen
+2fd145f8865b ksmbd: refuse to read a handle that is not open for reading
+b865310c41f5 drm/xe/guc: Treat CT-disabled TLB invalidation as cancelled
+a739c9192173 parisc: irq: Trace hardirq state in do_cpu_irq_mask()
+7d49d6e08986 riscv: efi: Map runtime MMIO with device attributes
+469b61e4be88 net: dsa: felix: fix NULL pointer dereference in felix_port_enable()
+f44d0e6a1d68 bpf: Check that an extension fits the hook of its target
+918bea2c6b68 bpf, arm64: Restore the shadow call stack pointer after an exception
+b059e957d07b arm64: kexec: use a typed entry to fix kCFI oops
+d7e3ce464470 mm/mempolicy: use one node set for interleave weights
+e3512c762862 vgacon: Fall back to the dummy console if mapping VGA memory fails
+aceadbccd428 ext4: don't track metadata buffers on an inode during fast commit replay
+feb416ba626e ASoC: qcom: audioreach: use a 32-bit container for S24_LE PCM
+c5bdb8757372 cpufreq: Skip inactive policies in cpufreq_driver_target()
+7d4a177d0d9b dma: swiotlb: Properly tear down the default pool on exit
+73bdf8773de4 kbuild: rust: disable function merging unconditionally
+3e8c853c959e mac802154: llsec: reject secured frames with security level 0
+1d1e8bc81f79 ipvs: validate cport in received sync records
+abf7185109d3 ring-buffer: Do not check si_mem_available() before deferred init completes
+e550f2b2b4aa scsi: mpi3mr: Validate reply frame size bounds
+c35761f43c58 net: gianfar: clear the pending Rx skb when freeing the Rx ring
+b10c986f1769 net: prevent receive header offset overflow during decapsulation
+1b02f90976d4 net: usb: smsc75xx: reject frames without a full header and FCS
