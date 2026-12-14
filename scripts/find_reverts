@@ -86,7 +86,7 @@ scan_year() {
 	# get a count of ids for this year
 	total_count=$(ls cve/published/"${year}"/*.sha1 | wc -l)
 
-	printf "Searching ${txtcyn}%4s${txtrst} CVE ids for ${txtgrn}${year}${txtrst} with ${txtcyn}${threads}${txtrst} processes...\n" "${total_count}"
+	printf "Searching ${txtcyn}%5s${txtrst} CVE ids for ${txtgrn}${year}${txtrst} with ${txtcyn}${threads}${txtrst} processes...\n" "${total_count}"
 	for id in cve/published/"${year}"/*.sha1 ; do
 		while :
 		do
