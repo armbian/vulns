@@ -1,0 +1,241 @@
+8b899b15cb3f drm/amdgpu: clear the entire mapping when partially unmapping
+62dae895f986 nvmet-auth: store the DH-CHAP key offset instead of hardcoding it
+706076f51eb7 nvmet: synchronize DH-CHAP secret removal
+d31322f7c000 KVM: x86/mmu: Flush TLBs if child SPTE is zapped when splitting a huge SPTE
+0b135caf3230 KVM: x86: Disable hypervisor (VMX Preemption) timer if TSC deadline wraps
+c876175f4bb8 KVM: x86: Reset local APIC timer metadata on RESET, INIT, and KVM_SET_LAPIC
+20bca73f7af4 RISC-V: KVM: Flush TLBs *before* dropping mmu_lock, e.g. when yielding
+42c613825bf2 LoongArch: KVM: Flush TLBs *before* dropping mmu_lock
+dc3709f44c96 KVM: x86/mmu: Flush all TLB entries, not a precise range, when yielding
+27e2443f180a KVM: x86/mmu: Flush TLBs in kvm_unmap_gfn_range() if the unmap may block/yield
+d6d94b952ac4 KVM: x86/xen: Pin kvm->mm prior to borrowing mm when setting event channel
+c4424cbaaf04 KVM: Invalidate all GFN=>PFN caches when VM and/or its process is dying
+28743b52a883 x86/fpu: Clear XSTATE_BV[i] in guest XSAVE state if guest FPU isn't in-use
+98d7c3da6a83 x86/fpu: Ensure guest FPU is resident in hardware when updating actual XFD MSR
+55abfb5917d3 KVM: VMX: Ensure pCPU is valid before sending IPI to deliver posted IRQ
+bbdf19889585 io_uring/net: don't copy msg_name on a recvmsg retry
+2f70f2cf62e8 io_uring/kbuf: clear REQ_F_BL_NO_RECYCLE on buffer put
+0e433c705aff io_uring: free the ring after a grace period
+e49d11587879 io_uring/filetable: don't install O_PATH files
+40162f8314a9 io_uring/timeout: hold timeout_lock for the link splice
+a6b53de207d3 io_uring/cancel: always walk links under timeout_lock
+449c7dc85024 io_uring/net: don't count the buffers of a send bundle
+437e79d6a2a7 io_uring/net: restore the cmsg buffer on recvmsg retry
+709d9af776fe io_uring/cancel: arm local work wakeups only for submitter
+fc66b07da5f4 io_uring: enforce task restrictions on blind MSG_RING
+1e9b13ae786d KVM: arm64: vgic-its: Bound PINTID during ITE table restore
+6ddf1c750857 irqchip/gic-v4: Contain VMAPTI vINTID to the expected boundaries
+0403edd7fc1c KVM: arm64: vgic-its: Add signal checks in scan_its_table()
+504fa43c028d KVM: arm64: vgic: Linearise AP list pruning process
+80a141905909 tls: set the copy cursor before cloning plaintext
+84050f6a6892 tcp: do not pass a BPF reqsk to an MPTCP listener
+c5de2ce2fccd tcp: fix shift-out-of-bounds in inet_csk_rto_backoff()
+9f2264b0730a tcp: fix shift-out-of-bounds in SYN-ACK retransmit timers
+90ae4042bd9f rxrpc: Fix kvec overflow when padding a path-MTU probe ACK
+250b42eb17b7 phonet: fix use-after-free in can_respond()
+f437c9599d69 ocfs2: don't free a NULL chunk in ocfs2_local_quota_add_chunk()
+e1aad0f1130a nvmet-fc: skip hostport handling when the LLDD provides no hosthandle
+04dcdfc5a636 nvmet-tcp: reserve connect header digest and align PDUs
+7c1b4ba4988f nvmet: bound zone append to BIO_MAX_VECS segments
+781066b4224d nvmet: zero the reservation report tail beyond NUMD
+c972b41fe1a5 net/x25: inherit the listening socket's security label on accept
+af6737b90668 net: af_key: fix use-after-free in dump_sp() on policy migrate
+ab5b219a7340 net: gso: fall back to skb_segment when fraglist cannot satisfy checksum
+ff73a2bb558f net: initialize sk_peer_lock in cloned sockets
+a428e36d7c61 net: openvswitch: make transport checksums writable
+a233b32f1a12 net: release netpoll dev_lock when NETDEV_PRE_UP vetoes an open
+2b63c96c723c net: reuseport: honour SO_LOCK_FILTER in SO_DETACH_REUSEPORT_BPF
+552253ba07f6 net: xfrm: interface: restore dst_orig on every xfrm interface
+0c79efef1680 net: zero the tail of ha->addr when allocating address list entries
+f544de87c3ee net/sched: act_csum: reject over-long packets before adding the offset
+dab101c9414d fork: clear p->mm when copy_process() fails
+49b51228a108 hugetlbfs: fix integer overflow in fallocate()
+da48afefa78d hugetlbfs: fix unmapping folios from private VMAs
+391f7207cb87 memcg: flush nr_charged_bytes when the obj stock trylock fails
+39e0ae8bf729 mm/hugetlb: fix mremap() racing with page migration
+18d1998802d7 mm/madvise: fix MADV_FREE handling for PMD-mapped THPs
+51fdc28d3465 mm/migrate: allocate destination folios before locking a batch
+f6f10d976c8a mm/swap: skip relocation of tableless clusters
+44926897b6c2 mm/vma: drop mm asynchronously in vma_start_read()
+a643a82e27ee mm: flush stale TLB entries before installing a CoW'ed folio
+f6ed0f2a0304 mm: list_lru: fix NULL deref when a folio moves to the root memcg
+9436a736a148 mm: mglru: splice all generations when reparenting a memcg
+4436e171b0a4 mm: vmscan: allow writeout of swapcache folios without anon mappings
+e983389736f2 mm/migrate_device: allocate THP deferred split heads
+4fc9c0406587 mm/migrate_device: don't collect a range twice
+20365e376b05 mm/migrate_device: don't let go of the fault page
+0f41c57aae7f mm/migrate_device: fix ksmd oops on a migrated KSM page
+11990871862e mm/migrate_device: fix use-after-free of the anon rmap
+9804b9e0e796 mm/migrate_device: look up fault folio after a split
+ee511454c59b net: skbuff: limit folio refcount when splicing from sockets
+7cdb6670b716 net: skbuff: limit folio refcount when splicing pages into skbs
+b92566b2648c USB: cdc-acm: refuse writes after disconnect
+f55a3f02ab41 usbip: clear actual_length after a failed receive
+7d7a30aa59b5 fhandle: only warn about disconnected directories
+8b1737750979 iomap: fix offset truncation in iomap_fill_dirty_folios() on 32-bit
+8996b7c8174a kernfs: recheck of->released after acquiring the active reference
+c58455f2c658 mount: don't let an empty mount namespace undo a chroot
+2f5b01184af4 user: don't let a chrooted task join a user namespace
+edc664da652c xattr: require inode owner or CAP_FOWNER to write user.* xattrs on sockets
+a9f0be2c5cb9 fs: reintroduce SB_I_MULTIROOT
+780a1d2de86a inet: reject unhashed sockets during timewait purge
+7c13d5d5afb4 inet: release newly acquired port on inet_csk_listen_start() hash error
+746dbdc5fa60 kcm: reject TLS on attached TCP sockets
+3bf0ed569563 l2tp: reject short IPv6 address attributes
+308bf0d44e1d mptcp: fix use-after-free of the subflow context on the delegated list
+724ee40d2dda mptcp: pm: don't let listeners pin their netns
+930025b86067 selinux: initialize sport/dport in __ad_net_init()
+00f445721c7f vsock/vmci: reject datagram binds in local network namespaces
+77bc0f253ff9 Bluetooth: RFCOMM: serialize RFCOMM_CONNINFO dlc->session dereference
+348d25516523 block: bounce user PI when writes may remap reference tags
+8c85b034ff02 futex: Don't check lock_ptr of an unqueued requeue-PI waiter
+1868b4bac643 lsm: put the copy up creds when an LSM hook fails
+ea04295b4f1f ntfs: convert a named $DATA stream safely when making room in a record
+2f3afcc47c3c xfrm: keep the mode module pinned until destroy_state returns
+d393ddcdd7e9 xfrm: serialize SA activation with state deletion
+8c031a30a93c xfrm: keep old state references until migration deletion completes
+f0e68014f4ac xfrm: hold migrated states through rollback
+923cfbb140b6 xfrm: replay: Fix late packet handling with ESN crypto offload
+bf04ebd04ece virtio_console: defer HVC polling out of the virtqueue callback
+f92b99703030 virtio_balloon: drain update works on probe error paths
+b88c75488ecc xfrm: iptfs: force a dst reference before queueing an skb
+a333fa9ddbfc drm/mediatek: mtk_crtc: Look up connector routes in the CRTC's own mmsys
+6f0901b538b0 drm/mediatek: mtk_crtc: Pick the connector route on every CRTC enable
+55852b30d5f7 drm/mediatek: Validate gamma_lut size
+cc0b0a62cbde Bluetooth: RFCOMM: Fix slab-use-after-free in rfcomm_dev_add()
+3f785ac73b3a Bluetooth: RFCOMM: hold port reference during TTY registration
+22d1972f6834 Bluetooth: RFCOMM: Hold the listener across child unlink
+56bc551ef79c Bluetooth: RFCOMM: Close the socket before transferring its DLC
+770318402e35 Bluetooth: SMP: Check the key size against le_min_key_size
+c43e28d4f2d2 xfs: initialize error in xfs_getfsmap_rtdev_rtbitmap()
+bca5d7312f37 fs: validate atomic writes after O_APPEND and limits
+f89a03c1e1db mac802154: Cancel scan work synchronously during hardware teardown
+4022afee3116 mac802154: free a replaced child
+0dc26e19f41e btrfs: fix double free of anon_dev in btrfs_get_root_ref() on -EEXIST
+bcf94025ade6 signal: fix lockup in complete_signal() racing with mt exec
+1c3668a2081d fork: Don't let copy_exec_state() fail before rt_mutex_init_task()
+a63f17c4caca ext4: don't use the kiocb after a direct read was queued
+0651cae60e84 net: lan966x: return an error for XDP frames that are not queued
+62d0ccd038ec netfilter: synproxy: prevent unbounded recursion in transmit path
+1ca5a3b4c235 sctp: pick the AUTH key by the data chunk type that is sent
+fad0d57b12f6 ipv6: fix MSG_SPLICE_PAGES with a dst trailer in __ip6_append_data()
+e2fb9368a416 tipc: compute the rekeying delay without wrapping
+ae12bd0175b2 xfrm: Give GC list nodes their own storage
+fee0b300b693 xfrm: Serialize device state teardown
+d4a171f1bcd6 xfrm: Wait for an RCU grace period before freeing device state
+622f31147e57 net/mlx5: fix a stack over-read in the QP debugfs
+431f957cb67c tcp: fix CA module refcount underflow in tcp_v4_syn_recv_sock()
+001879cb06d3 gpio: loongson: Fix potential use-after-free on unbind
+842e752b40bf gpio: sifive: Unregister the GPIO chip on unbind
+00d1323b10c6 gpio: xlp: Unregister the GPIO chip on unbind
+21a41535cf17 net/mlx5e: fix NULL pointer dereference in arfs_create_groups()
+6d92304f976e nvmet-fc: put queue ref after FCP IOD cleanup
+dec3191a7393 nvme-tcp: fix use of a released socket in nvme_tcp_poll()
+5cce12122887 nvme-auth: validate DH value length when reusing a group
+9f333c38eac9 drm/panthor: Fix NULL pointer dereference in sync signal cleanup
+d6beb0073327 nvme-fc: initialize result on transport failure
+b3d348de3e99 netfilter: nft_synproxy: only handle pure SYN and ACK packets
+ee5c04c7d9d5 netfilter: nf_tables: only disable tables on a dormant transition
+290165095b08 bpf: Prevent reopening BPF token inodes
+6649289ce691 ALSA: FCP: avoid leaking uninitialized heap memory in fcp_ioctl_cmd()
+7903980261cb net/mlx5: HWS, fix action STE double free on rule update
+b00c038c67ae watchdog: ebc-c384_wdt: Set .owner = THIS_MODULE in watchdog_ops
+a459df8f58b7 tipc: require a NUL-terminated media name
+ce0791c3406e net/mlx5e: TC, Fix parse_attr leak on branch attr alloc failure
+a0c304e6db0f sctp: keep the port of a bound socket when adding an address fails
+1ad5ef488d42 tipc: free the tunnel packets when failover tunnelling stops early
+6671b690dd5e genetlink: Reject joining multicast groups no family owns
+0d546d385c30 xsk: parse Tx batches in packet units for all shared-UMEM pools
+7a3ee12c2009 net: keep skbs that carry a socket out of gro_cells gro
+858187069c79 mm/hugetlb: charge the copy made at fork to the parent
+b6c8f45ed340 pfcp: drop packets until the device is initialised
+c1c39137dcc3 net: don't leave napi->timer queued when deleting a napi
+9380796af998 drm/xe: Hold a fence reference while waiting for migration
+a8b342430e35 drm/xe/guc: Reject a duplicate deregister-done G2H
+fae85bb910f1 drm/mediatek: dsi: Don't let a signal cut the IRQ wait short
+a4a304f126da bpf: Use the checked TCP header length in the syncookie helpers
+7382c17cf306 tcp: do not BUG on an unreadable urgent byte
+b90f0094937e drm/panthor: Fix iova_mapped_as_huge_page() for imported BOs
+fe72539089a5 tcp_metrics: fix zero snd_cwnd_clamp from a half updated entry
+fd535e97a1f3 bpf: Reject raw tracepoint links on coming modules
+3d6bc938760f bpf: Reject kprobe_multi links on coming modules
+22d31f270ef6 bpf: Read the pid ns once in bpf_task_from_vpid()
+adfc32b685e8 lib/buildid: Check the offset before __kernel_read()
+12af212c4ffa lib/buildid: Limit the number of ELF notes per parse
+f6f85b59efbd bpf: Destroy inode storage after an RCU grace period
+dc6e8c0b700a firewire: core: fix use-after-free in build_tree() error path
+3f5836568741 ntfs: bound the adjacent cluster in MFT bitmap extension
+136760737a76 ntfs: don't let a fatal signal interrupt metadata reads
+d03e35d8317a xen/events: take xenbus device reference for events
+9a4a429a9682 xen/blkback: avoid freeing xenbus-device before end of use
+dfcc1c2997ba xen/pciback: fix config space access validation
+eefd1a52182c xen-netback: serialise multicast filter list updates across queues
+d369d8cad458 xen-netback: reset the hash configuration when the control ring goes away
+98a283a1f3d6 xen-netfront: unregister the XDP rxq before destroying its page_pool
+b26dd76962f7 tracing: Hold file reference in splice buffer_ref
+f19be31878d4 tracing: Fix deadlock and UAF when rmdir races with backup autoremove
+83df541b1f18 tracing: Free all event filters after RCU synchronization
+c7868604fda5 tracing/histograms: Reject non-string fields for synthetic string fields
+a0b98d51112d mm: report all-zero cachestat for DAX mappings
+6c6b3f2e6b53 media: amd: isp4: hold buf_list_lock while sending buffers at stream start
+6b745a4ae88a scsi: target: core: Disable protection processing for zero-block transfers
+dd6ff53a2706 scsi: mpt3sas: Fix off-by-one in NVMe PRP list transfer size limit
+39cbb13df4c3 usb: storage: shuttle_usbat: set the ATA sector size at device init
+4ac4766e93f3 cgroup: Fix divide error on long fractions in cgroup_parse_float()
+49d6c6c88b9d xfrm: esp: reset outer TCP GSO metadata on espintcp input
+b7fa6736fdff nvme: reject a controller type change on reinitialization
+c4f79502c168 xfs: force all shared extent swap to use rmap shared path
+ef7bf0628915 xsk: set network header on skb at generic transmit
+e6474ead54b8 ptp: vmclock: keep the device state until the last file is closed
+342e62fd34c2 tcp: purge Fast Open RST queue when listen() fails
+90fecf474972 tcp: drain the queues of a listen() that fails
+da4d3b7a809a nvmet: fix one-byte overflow in configfs string show callbacks
+b4f63023d7cc mm/huge_memory: use NOFS when allocating while splitting folios
+103e9222968e mm, swap: fix potential NULL dereference when trying a sleep table allocation
+afc0507d6e15 mm/swap: publish cluster tables after reacquiring allocator locks
+65f208e1e608 mm/swapfile: drop a large unmapped swap-in folio in unuse_pte()
+ee5c8fcd0263 net: skbuff: limit folio refcount when copying skb frag references
+0f48b1d42710 net: fix xfrm_state refcount underflow and leak in skb_ext COW
+9f841ee30156 netfilter: xt_IDLETIMER: restrict to init_net
+46a9489976c3 netfilter: conntrack: wait for RCU readers before freeing the hash
+09ef4f3696ff netfilter: conntrack: skip unconfirmed entries in /proc/net/nf_conntrack
+9efdefb098e5 netfilter: conntrack: prevent helper extension relocation
+75dc1bad7897 netfilter: bridge: detach conntrack template on invalid IP frames
+a914eda8aad7 xfrm: iptfs: make room before copying a continuation in reassembly
+66a8ea84d849 xfrm: ipcomp: account full fragment pages in truesize
+f0c21f107b22 xfrm: fix selector matching for IPv6 atomic fragments
+a1fcc50e87dc xfrm: fix IPv6 first-fragment protocol decode
+1213df0bc599 xfrm/compat: pass on the translated length of a socket policy
+ccdf17db1bca selinux: reject a 65535-byte xfrm context that ctx_len cannot hold
+b30d7199af28 scsi: target: iscsi: Run the Time2Retain handler in process context
+5584a17feee0 ipv6: do not wait for a running gc in ip6_dst_gc()
+e43576b42064 sched_ext: Don't skip NONE tasks in sched_ext_dead()
+a26bd9acee2f usb: gadget: composite: pass the validated interface index
+4c2abd86d107 x86/CPU: Fix FPDSS on Hygon
+86d477c009ed x86/entry: Make SafeRET robust also against NMIs
+fa3089a04a4d workqueue: fix cancel_work_sync() on ordered workqueues
+a4b5c8d6de91 vsock/bpf: fix zero-length, MSG_OOB and MSG_ERRQUEUE reads
+cfd56c8720f8 vsock/bpf: release sock lock while waiting for data in recvmsg
+0eee4a53c8b2 mptcp: clear inet_opt in the child of an IPv6 listener
+78289c2e39ef mptcp: don't leak an orphan when the PM closes its last subflow
+767e6df88441 mptcp: drain the queues of a listen() that fails
+7ed616970b65 mptcp: gate diag sequence counters on CAP_NET_ADMIN
+ff3a60db8ee8 mptcp: initialize drop_req in subflow_init_req()
+7f1c51dce304 mptcp: leave an orphan's DATA_FIN to the worker
+7ad760b1be33 watchdog: core: Don't report time left for a stopped watchdog
+232ff0632f8c usb: dwc2: gadget: fix off-by-one in ep_from_windex bounds check
+e6beabd9982c usb: gadget: u_ether: Protect dev->gadget access with dev->lock
+ac78c8297a09 usb: gadget: f_fs: let the request keep its fence
+69b3b657087f usb: gadget: f_tcm: queue the BOT status requests with GFP_ATOMIC
+a784e99201af USB: gadget: Fix UAF in gadgetfs_fill_super()
+ce05cc49d8c4 usb: cdns3: imx: fix kernel panic on remove due to kfree of static platform_data
+d3edf3c40819 usb-storage: onetouch: Fix potential use-after-free on input failure
+826d8fe80db5 usb: dwc2: wait for the TT clear in endpoint_disable
+a3fee4e3cebe usb: dwc3: host: fix dangling xhci pointer on init failure
+81cd3d517019 usb: dwc3: host: fix props[] overflow when all quirks are enabled
+6068ddadca55 usb: gadget: snps_udc_plat: lock out the interrupt
+97002d33afe7 usb: host: oxu210hp-hcd: fix oxu_qh_alloc() deadlock
+49d3668edddf usb: isp1760: wait for the TT clear in endpoint_disable
+7b7f7dd39b96 usb: renesas_usbhs: link URBs with interrupts disabled
+0baf734efbcc usb: typec: mux: tusb1046: fix oops on accessory modes
+b1c46affc996 usb: typec: tcpm: don't wait for the VDM discovery work
